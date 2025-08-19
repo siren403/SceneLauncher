@@ -33,6 +33,11 @@ namespace SceneLauncher.VContainer
                 return;
             }
 
+            if (SceneManager.sceneCount == 1 && SceneManager.GetSceneAt(0).name.StartsWith("InitTestScene"))
+            {
+                return;
+            }
+
             bool loadedMainScene = false;
             for (int i = 0; i < SceneManager.sceneCount; i++)
             {
